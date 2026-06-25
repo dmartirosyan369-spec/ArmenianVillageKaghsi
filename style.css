@@ -1,0 +1,172 @@
+table,th,td{
+    border: solid;
+    border-radius: 10px;
+    border-color: #ffd966;
+}
+.card {
+  padding: 20px;
+}
+/* --- Body & Base Styles --- */
+body {
+    margin: 0;
+    font-family: "Noto Sans Armenian", sans-serif;
+    color: #fff;
+    background: url('images/2.jpg') no-repeat center center fixed;
+    background-size: cover;
+    scroll-behavior: smooth;
+    perspective: 1000px;
+}
+
+/* --- Header --- */
+header {
+    background: rgba(0, 0, 0, 0.5);
+    text-align: center;
+    padding: 50px 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    transform-style: preserve-3d;
+}
+
+header h1{
+    font-size: 48px;
+    margin: 0;
+    color: #ffd966;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+.click-zoom {
+      width: 100%;
+      height: auto;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .click-zoom.enlarged {
+      transform: scale(4);
+      position: relative;       /* կամ absolute, եթե պետք է */
+      z-index: 9999;        
+
+    }
+
+header h3{
+    font-size: 48px;
+    margin: 0;
+    color: #ffd966;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #f0e68c;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+}
+
+/* --- Glass Navigation --- */
+
+nav.glass-nav {
+    position: sticky;
+    top: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+    margin: 0 auto 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    z-index: 100;
+    transition: all 0.3s ease;
+    opacity: 0;
+}
+nav.glass-nav:hover {
+    opacity: 1;
+    visibility: visible;
+}
+nav.glass-nav.nav-hover-top {
+    transform: scale(1.05);
+    background: rgba(255, 204, 102, 0.3);
+    box-shadow: 0 12px 40px rgba(255, 204, 102, 0.5);
+}
+
+nav.glass-nav a {
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 5px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+}
+
+nav.glass-nav a:hover {
+    background: rgba(255, 204, 102, 0.85);
+    color: #000;
+    transform: scale(1.1);
+}
+
+/* --- Section Styles --- */
+section {
+    background: rgba(0, 0, 0, 0.5);
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 950px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+}
+
+section h2 {
+    color: #ffd966;
+    margin-bottom: 15px;
+}
+
+section p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* --- Parallax Card Gallery --- */
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.parallax-card {
+    perspective: 1000px;
+    border-radius: 15px;
+}
+
+.parallax-card img {
+    width: 150px;
+    border-radius: 15px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+.parallax-card img:hover {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+/* --- Footer --- */
+footer {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* --- Dark mode --- */
+@media (prefers-color-scheme: dark) {
+    nav.glass-nav {
+        background: rgba(0,0,0,0.25);
+    }
+}
